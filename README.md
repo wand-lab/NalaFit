@@ -31,7 +31,7 @@ I may include support for things like exponential fits with baseline or biexpone
 
 ### Install NalaFit
 ```bash
-    pip install git+https://github.com/anthony-bishop-tamu/NalaFit.git@main
+    pip install git+https://github.com/wand-lab/NalaFit.git@main
 ```
 Be sure your target conda environment is active!
 pip should automatically install the following dependencies
@@ -82,3 +82,7 @@ Data are normalized prior to fitting
 
     
 
+
+## License
+
+NalaFit is released under the Apache License 2.0. See [LICENSE](LICENSE).
